@@ -1,0 +1,16 @@
+{
+  "name": "Removeailabel",
+  "short_name": "Removeailabel",
+  "description": "Strip C2PA, XMP and EXIF AI labels from your files in your browser. Free, no sign-up, no upload - your file never leaves your device.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#101820",
+  "theme_color": "#101820",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

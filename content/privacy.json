@@ -1,0 +1,39 @@
+{
+  "title": "Privacy Policy | Removeailabel",
+  "description": "Removeailabel processes images in your browser: nothing is uploaded, nothing is stored on a server. What this site collects, and how to ask for deletion.",
+  "h1": "Privacy Policy",
+  "heroText": "The tool is built so there is nothing to protect: your image is processed in your browser and never uploaded. This page covers the small amount of data the site itself touches.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-the-tool-reads",
+      "title": "What the tool reads and changes",
+      "body": "When you drop in an image, the tool reads its AI signals — c2pa metadata, xmp metadata, EXIF fields and PNG text chunks — rebuilds the file with those signals stripped and its pixels untouched, and hands the result back to your browser for download. This happens on your device: no copy of your image reaches our servers, so we cannot see, keep or leak it."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (success or failure, file type and rough size), with no filename, no content and no identifier, so we can see whether the tool works. That summary cannot be linked back to you or to your image."
+    },
+    {
+      "id": "what-we-store",
+      "title": "What the site stores",
+      "body": "Messages you send through the contact form, so we can answer them, deleted on request. If you subscribe to a paid plan, Stripe holds your payment details; we keep only your account record and plan status."
+    },
+    {
+      "id": "third-parties",
+      "title": "Third parties",
+      "body": "The only third party that handles visitor data is Stripe, during checkout on the pricing page. The site runs no advertising trackers and sells no data."
+    },
+    {
+      "id": "deletion",
+      "title": "Asking for deletion",
+      "body": "Write through the [contact form](/contact/) and we confirm what we hold about you and delete it."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy"
+  }
+}

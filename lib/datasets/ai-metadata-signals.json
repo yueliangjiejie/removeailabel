@@ -1,0 +1,102 @@
+{
+ "collection": "ai-metadata-signals",
+ "observedAt": "2026-12-23T15:41:24.512Z",
+ "recordCount": 10,
+ "records": [
+  {
+   "name": "Video C2PA removal",
+   "fields": {
+    "files": "MP4, MOV",
+    "what-it-removes": "C2PA Content Credentials boxes",
+    "what-changes": "Only the C2PA box. The tool keeps the original video and audio streams.",
+    "where-it-runs-and-cost": "Your browser. Free, no sign-up."
+   },
+   "sourceUrl": "https://removeailabel.io/"
+  },
+  {
+   "name": "Video SynthID removal",
+   "fields": {
+    "files": "MP4, MOV",
+    "what-it-removes": "SynthID watermark in the video frames",
+    "what-changes": "SynthID removal processes the frames. Fine details can change.",
+    "where-it-runs-and-cost": "Our server. Uses credits. See pricing."
+   },
+   "sourceUrl": "https://removeailabel.io/"
+  },
+  {
+   "name": "Video metadata remover",
+   "fields": {
+    "files": "MP4, MOV, M4V",
+    "what-it-removes": "Header dates, location tags, titles, XMP and C2PA",
+    "what-changes": "Only metadata. The tool keeps the original video and audio streams.",
+    "where-it-runs-and-cost": "Your browser. Free, no sign-up."
+   },
+   "sourceUrl": "https://removeailabel.io/"
+  },
+  {
+   "name": "Quick clean",
+   "fields": {
+    "files": "JPG, PNG, WebP",
+    "what-it-removes": "C2PA, EXIF, XMP and IPTC metadata, including GPS",
+    "what-changes": "Quick clean saves JPEG and WebP at high quality. PNG stays lossless.",
+    "where-it-runs-and-cost": "Our server. Free and unlimited, with no account needed."
+   },
+   "sourceUrl": "https://removeailabel.io/"
+  },
+  {
+   "name": "All-in-one",
+   "fields": {
+    "files": "JPG, PNG, WebP",
+    "what-it-removes": "C2PA, metadata and SynthID together",
+    "what-changes": "All-in-one processes the pixels. Fine details can change.",
+    "where-it-runs-and-cost": "Our server. Free trial for eligible accounts, then credits."
+   },
+   "sourceUrl": "https://removeailabel.io/"
+  },
+  {
+   "name": "Instagram, Facebook, Threads",
+   "fields": {
+    "label-people-see": "\"AI info\" (formerly \"Made with AI\"). It sits on the post for AI-made content and in the menu for AI edits.",
+    "signals-it-reads": "C2PA, IPTC, invisible watermarks, your disclosure",
+    "remove-after-posting": "No. Delete the post, clean the file and post it again."
+   },
+   "sourceUrl": "https://removeailabel.io/"
+  },
+  {
+   "name": "TikTok",
+   "fields": {
+    "label-people-see": "\"AI-generated\" (automatic) or \"Creator labeled as AI-generated\"",
+    "signals-it-reads": "C2PA, TikTok's own watermark, TikTok AI effects, your disclosure",
+    "remove-after-posting": "No. TikTok says you cannot remove the label from a live post."
+   },
+   "sourceUrl": "https://removeailabel.io/"
+  },
+  {
+   "name": "YouTube",
+   "fields": {
+    "label-people-see": "\"Altered or synthetic content\"",
+    "signals-it-reads": "Your disclosure in YouTube Studio, C2PA, YouTube's own checks",
+    "remove-after-posting": "Only your own disclosure. A label from Content Credentials stays. Clean the file before upload."
+   },
+   "sourceUrl": "https://removeailabel.io/"
+  },
+  {
+   "name": "LinkedIn",
+   "fields": {
+    "label-people-see": "\"CR\" Content Credentials icon",
+    "signals-it-reads": "C2PA",
+    "remove-after-posting": "Post a clean copy."
+   },
+   "sourceUrl": "https://removeailabel.io/"
+  },
+  {
+   "name": "Pinterest",
+   "fields": {
+    "label-people-see": "\"AI modified\"",
+    "signals-it-reads": "IPTC metadata and its own image classifiers",
+    "remove-after-posting": "You can appeal."
+   },
+   "sourceUrl": "https://removeailabel.io/"
+  }
+ ]
+}

@@ -1,0 +1,1037 @@
+{
+  "title": "Removeailabel — Remove AI Labels from Photos, Free & No Upload",
+  "description": "Strip C2PA, XMP and EXIF AI labels from your files in your browser. Free, no sign-up, no upload - your file never leaves your device.",
+  "brandName": "Removeailabel",
+  "domain": "removeailabel.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Remove AI Label from Photos - Free, No Upload | Removeailabel",
+    "description": "Remove AI label signals - C2PA, XMP and EXIF fields - from a photo in your browser. Pixels untouched, nothing uploaded. Free, no account, download the clean copy.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "AI Label Remover",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "b66a4dd8a9208cb9639d57e6f92da18f26d4eab95050e0268223762bda60e864",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:79c1fa9734f9f927dfec3869b6195c38169ec1dadfa2f0bdb59082d271454bb6",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Pricing | Removeailabel",
+    "description": "Plans for the Removeailabel ai label remover: a free browser tool, Pro from $4.99 for your first month, Studio for high-volume image and video cleaning.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "0b2d7d39ff73685eecc2f951725d0facf8570f57ab6108f9ad01e617e3ea1ad7",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:1420708ec4be1f2edc180bbe6e9bebe71fa47d827f63fa79e61afe5c860bd4a4",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Removeailabel",
+    "description": "Write to Removeailabel about a cleaning result that looks wrong, a label that comes back, billing or privacy. Every message goes through the form on this page.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact Removeailabel",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "f7774fe8378b86f3dd9b6cd0d0123bddd1d3296f6b0190d06a399fc5db183585",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:c9ff21e347d8e1c31d30e42de63a525fd728e0d29e7d9a7f4740a31686ef6673",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy | Removeailabel",
+    "description": "Removeailabel processes images in your browser: nothing is uploaded, nothing is stored on a server. What this site collects, and how to ask for deletion.",
+    "index": true,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy Policy | Removeailabel",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "760925e3ea6dbba5bc379d19203a9374eaf15546221c6d3c2f6a69dd2d10dca9",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:49569d1e37ce0e67fbe902e4322a654512ed1199bdeb46c636a3f56408a367f5",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Service | Removeailabel",
+    "description": "The terms for using Removeailabel: an independent tool site run by its owner, provided as is, with your images remaining yours.",
+    "index": true,
+    "canonical": "/terms/",
+    "navLabel": "Terms of Service | Removeailabel",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "323a56e5e1fcd3824e509ccf98ba10d52c41f768c84e1e786b70d67ba2fd5dc6",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:38d6a70b5e38e118f4bcf5edf4bd3f22487358c1f747a6d012b14686ed50eccc",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookie Policy | Removeailabel",
+    "description": "Removeailabel sets only the cookies the site needs to run and to keep paid sessions active. No advertising cookies, no cross-site tracking.",
+    "index": true,
+    "canonical": "/cookies/",
+    "navLabel": "Cookie Policy | Removeailabel",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "f656ba5fe29f17f0cac3882240d696e3c32aebcd6d5d31997c9d6c58378befa3",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:f742c2eb6cc65901719cdf9acc2fb62623fd90db7cd30250f5fc1a128e5aef83",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Refund Policy | Removeailabel",
+    "description": "Refunds at Removeailabel: write within 14 days of a charge through the contact form. Cancelling stops the next charge; cleaned files stay yours.",
+    "index": true,
+    "canonical": "/refund/",
+    "navLabel": "Refund Policy | Removeailabel",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "d211b365d467d14dd3100e29df2d3eabda93ff90655dbf7c84532cbc226d249d",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:4b9292a54382587462573d67377da99bd322b2919e661837a7301c194e7696df",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  }
+],
+  "nav": [
+  {
+    "label": "AI Label Remover",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#101820",
+  "surface": "#18242e",
+  "text": "#eef3f6",
+  "accent": "#3fbf9f",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "",
+  "navigationModel": "",
+  "heroComposition": "",
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "backgroundTexture": "",
+  "dataDisplay": "",
+  "iconLanguage": "",
+  "sectionSequence": [
+    "tool-first-screen",
+    "signal-table",
+    "where-labels-come-from",
+    "how-it-works",
+    "worked-example",
+    "formats",
+    "who-this-is-for",
+    "what-a-label-is",
+    "limits",
+    "paid-one-liner",
+    "faq",
+    "back-to-tool"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "",
+    "",
+    ""
+  ],
+  "typeScale": 1.6,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 72,
+  "maxWidth": 1120,
+  "colors": {
+    "background": "#101820",
+    "surface": "#18242e",
+    "text": "#eef3f6",
+    "accent": "#3fbf9f",
+    "secondary": "#a9b8c2",
+    "gradient": {
+      "angle": 180,
+      "from": "#162c2f",
+      "to": "#1e4a46"
+    },
+    "font": "'Inter', sans-serif",
+    "headingFont": "'Bricolage Grotesque', sans-serif"
+  },
+  "variantDefaults": {
+    "hero": "",
+    "tool": "",
+    "upload": "",
+    "button": "",
+    "cards": "",
+    "faq": "",
+    "statusStrip": "",
+    "table": "",
+    "input": "",
+    "select": "",
+    "slider": ""
+  },
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 0.9,
+      "group": 1,
+      "section": 1.15
+    },
+    "headingTracking": "-0.01em",
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.8,
+      "distance": 1,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "The label lives in the file, not the photo.",
+    "lede": "Strip the AI label signals from your image in your browser and download a clean copy — nothing is uploaded."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero",
+        "variant": "one compact left-aligned line that reads as the tool's title",
+        "emphasis": "lead"
+      },
+      {
+        "type": "tool",
+        "variant": "full-width paper-inspector bench card: dashed drop zone, tea",
+        "capability": "ai-label-remover",
+        "motion": "found fields arrive line by line on scan; the removal stroke"
+      },
+      {
+        "type": "statusStrip",
+        "variant": "one quiet 13px line inside the bench card's bottom edge",
+        "label": "Runs in your browser. Nothing uploaded. Free, no sign-up."
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "table",
+                "variant": "real table, signal column left, kept-column text at reading",
+                "source": "what-gets-removed",
+                "mobilePresentation": "cards"
+              }
+            ]
+          },
+          {
+            "type": "aside",
+            "span": 5,
+            "sticky": true,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "quiet reading column beside the signal table",
+                "source": "where-ai-labels-come-from"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "steps",
+        "variant": "four plain numerals at text size, generous gaps, no badges",
+        "source": "how-it-works"
+      },
+      {
+        "type": "media",
+        "variant": "wide low abstract ledger figure at 12px radius, one 13px cap",
+        "source": "worked-example"
+      },
+      {
+        "type": "cards",
+        "variant": "three horizontal format cards, surface one tone above the gr",
+        "source": "formats"
+      },
+      {
+        "type": "cards",
+        "variant": "four horizontal cards, each fact once",
+        "source": "who-this-is-for"
+      },
+      {
+        "type": "cards",
+        "variant": "three stacked layer cards, the metadata-layer card carried o",
+        "source": "what-an-ai-label-is"
+      },
+      {
+        "type": "cards",
+        "variant": "three honesty cards, quiet surface, no icons",
+        "source": "limits"
+      },
+      {
+        "type": "prose",
+        "variant": "one short quiet paragraph, the paid fact once",
+        "source": "go-further"
+      },
+      {
+        "type": "faq",
+        "variant": "single column, bold same-size questions, answers in body col",
+        "source": "faq"
+      },
+      {
+        "type": "actions",
+        "variant": "one primary-styled in-page link back to the tool, wording us",
+        "source": "clean-your-photo"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact line naming the page, with the monthly/annual to",
+          "emphasis": "lead"
+        },
+        {
+          "type": "cards",
+          "variant": "three plan cards side by side at 1440: Free, Pro (recommende",
+          "source": "plans",
+          "motion": "billing toggle swaps the visible price and each card's actio"
+        },
+        {
+          "type": "table",
+          "variant": "comparison table under small headings, recommended column ti",
+          "source": "comparison"
+        },
+        {
+          "type": "prose",
+          "variant": "short verified trust note",
+          "source": "trust"
+        },
+        {
+          "type": "faq",
+          "variant": "collapsed questions on billing, cancelling and refunds",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "emphasis": "lead"
+        },
+        {
+          "type": "cards",
+          "variant": "five horizontal cards, each one thing to write about",
+          "source": "what-to-write"
+        },
+        {
+          "type": "prose",
+          "variant": "quiet reading column",
+          "source": "cannot-help"
+        },
+        {
+          "type": "prose",
+          "source": "about-this-site"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "what-the-tool-reads"
+        },
+        {
+          "type": "prose",
+          "source": "what-we-store"
+        },
+        {
+          "type": "prose",
+          "source": "third-parties"
+        },
+        {
+          "type": "prose",
+          "source": "deletion"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "the-service"
+        },
+        {
+          "type": "prose",
+          "source": "your-content"
+        },
+        {
+          "type": "prose",
+          "source": "acceptable-use"
+        },
+        {
+          "type": "prose",
+          "source": "plans"
+        },
+        {
+          "type": "prose",
+          "source": "changes"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "what-we-set"
+        },
+        {
+          "type": "prose",
+          "source": "third-party-cookies"
+        },
+        {
+          "type": "prose",
+          "source": "controlling-cookies"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "policy"
+        },
+        {
+          "type": "prose",
+          "source": "cancellations"
+        },
+        {
+          "type": "prose",
+          "source": "first-month"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact left-aligned line that reads as the tool's title",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "full-width paper-inspector bench card: dashed drop zone, tea",
+          "capability": "ai-label-remover",
+          "motion": "found fields arrive line by line on scan; the removal stroke"
+        },
+        {
+          "type": "statusStrip",
+          "variant": "one quiet 13px line inside the bench card's bottom edge",
+          "label": "Runs in your browser. Nothing uploaded. Free, no sign-up."
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "table",
+                  "variant": "real table, signal column left, kept-column text at reading",
+                  "source": "what-gets-removed",
+                  "mobilePresentation": "cards"
+                }
+              ]
+            },
+            {
+              "type": "aside",
+              "span": 5,
+              "sticky": true,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "quiet reading column beside the signal table",
+                  "source": "where-ai-labels-come-from"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "variant": "four plain numerals at text size, generous gaps, no badges",
+          "source": "how-it-works"
+        },
+        {
+          "type": "media",
+          "variant": "wide low abstract ledger figure at 12px radius, one 13px cap",
+          "source": "worked-example"
+        },
+        {
+          "type": "cards",
+          "variant": "three horizontal format cards, surface one tone above the gr",
+          "source": "formats"
+        },
+        {
+          "type": "cards",
+          "variant": "four horizontal cards, each fact once",
+          "source": "who-this-is-for"
+        },
+        {
+          "type": "cards",
+          "variant": "three stacked layer cards, the metadata-layer card carried o",
+          "source": "what-an-ai-label-is"
+        },
+        {
+          "type": "cards",
+          "variant": "three honesty cards, quiet surface, no icons",
+          "source": "limits"
+        },
+        {
+          "type": "prose",
+          "variant": "one short quiet paragraph, the paid fact once",
+          "source": "go-further"
+        },
+        {
+          "type": "faq",
+          "variant": "single column, bold same-size questions, answers in body col",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "variant": "one primary-styled in-page link back to the tool, wording us",
+          "source": "clean-your-photo"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "ai-label-remover",
+    "title": "AI Label Remover",
+    "jtbd": "Strip AI label signals (C2PA, AI-related XMP and EXIF fields, PNG text chunks) from an image in the visitor's browser, rebuild it with pixels untouched, show a before/after diff, and offer the cleaned file for download without any upload.",
+    "inputs": [
+      {
+        "id": "image",
+        "kind": "file",
+        "label": "Choose a photo (PNG or JPEG)",
+        "required": true,
+        "typical": {
+          "kind": "photo",
+          "profile": "a studio shot or export about to be published; may carry C2PA/XMP/EXIF signals"
+        }
+      },
+      {
+        "id": "format",
+        "kind": "select",
+        "label": "Output format",
+        "options": [
+          {
+            "value": "png",
+            "label": "PNG"
+          },
+          {
+            "value": "jpeg",
+            "label": "JPEG (quality 0.92)"
+          }
+        ]
+      }
+    ],
+    "output": {
+      "label": "Cleaned image — the scan list, the pixel-untouched confirmation and the cleaned"
+    },
+    "acceptance": [
+      {
+        "id": "idle-not-ready",
+        "given": {
+          "format": "png"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Choose a photo"
+          },
+          {
+            "kind": "contains",
+            "value": "Remove AI label and rebuild image"
+          }
+        ],
+        "files": {
+          "image": null
+        }
+      },
+      {
+        "id": "png-cleaned-download",
+        "given": {
+          "format": "png"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Download cleaned image"
+          },
+          {
+            "kind": "contains",
+            "value": "Pixels untouched"
+          }
+        ],
+        "files": {
+          "image": {
+            "name": "tiny.png",
+            "mimeType": "image/png",
+            "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="
+          }
+        }
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Scan and rebuild run with FileReader and in-browser encoding only; the file never leaves the device."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Strip AI label signals (C2PA, AI-related XMP and EXIF fields, PNG text chunks) from an image in the visitor's browser, rebuild it with pixels untouched, show a before/after diff, and offer the cleaned file for download without any upload."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"]},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "21122bde12d66d6ecea8b64d4fb6492011bfcfac1dce597d99c1061193262772",
+  "assetPlan": [
+  {
+    "path": "/images/entities/signal-c2pa.svg",
+    "subject": "C2PA Content Credentials",
+    "purpose": "",
+    "alt": "C2PA Content Credentials",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "signal-c2pa",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/signal-xmp.svg",
+    "subject": "XMP metadata",
+    "purpose": "",
+    "alt": "XMP metadata",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "signal-xmp",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/signal-exif.svg",
+    "subject": "EXIF data",
+    "purpose": "",
+    "alt": "EXIF data",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "signal-exif",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/signal-png.svg",
+    "subject": "PNG text chunks",
+    "purpose": "",
+    "alt": "PNG text chunks",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "signal-png",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/signal-overview.svg",
+    "subject": "Photo metadata overall",
+    "purpose": "",
+    "alt": "Photo metadata overall",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "signal-overview",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/images-per-month.svg",
+    "subject": "Images per month",
+    "purpose": "",
+    "alt": "Images per month",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Images per month",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/files-per-job.svg",
+    "subject": "Files per job",
+    "purpose": "",
+    "alt": "Files per job",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Files per job",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/video-files-per-month.svg",
+    "subject": "Video files per month",
+    "purpose": "",
+    "alt": "Video files per month",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Video files per month",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/longest-video-clip.svg",
+    "subject": "Longest video clip",
+    "purpose": "",
+    "alt": "Longest video clip",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Longest video clip",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#101820;--surface:#18242e;--surface-alt:#20303c;--text:#eef3f6;--text-quiet:#a9b8c2;--accent:#3fbf9f;--on-accent:#06231b;--line:#2c3a46;--radius:14px;--radius-control:8px;} body{background:var(--background);color:var(--text);font-family:'Inter',sans-serif;line-height:1.6;} h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;font-weight:600;letter-spacing:-0.01em;} .strike-field{text-decoration:line-through;text-decoration-color:var(--accent);text-decoration-thickness:2px;} a{color:var(--accent);}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "ai-label-remover"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "AI Label Remover",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      }
+    ]
+  },
+  {
+    "title": "Support",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      },
+      {
+        "label": "Refund Policy",
+        "href": "/refund/"
+      }
+    ]
+  },
+  {
+    "title": "Legal",
+    "links": [
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms of Service",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "Removeailabel is an independent site run by its owner, with no affiliation to Meta, Instagram, Google, Adobe or any AI-tool maker. Cleaning removes metadata signals only — pixel watermarks and platform disclosure duties are outside its reach."
+}

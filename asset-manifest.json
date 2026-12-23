@@ -1,0 +1,14 @@
+{
+  "available": [
+    "/images/entities/signal-c2pa.svg",
+    "/images/entities/signal-xmp.svg",
+    "/images/entities/signal-exif.svg",
+    "/images/entities/signal-png.svg",
+    "/images/entities/signal-overview.svg",
+    "/images/entities/images-per-month.svg",
+    "/images/entities/files-per-job.svg",
+    "/images/entities/video-files-per-month.svg",
+    "/images/entities/longest-video-clip.svg"
+  ],
+  "missing": []
+}

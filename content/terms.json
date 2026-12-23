@@ -1,0 +1,39 @@
+{
+  "title": "Terms of Service | Removeailabel",
+  "description": "The terms for using Removeailabel: an independent tool site run by its owner, provided as is, with your images remaining yours.",
+  "h1": "Terms of Service",
+  "heroText": "Short terms for a simple service: a browser tool and, if you subscribe, a paid plan. Use the tool, keep your rights, and know where the responsibility sits.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "the-service",
+      "title": "The service",
+      "body": "Removeailabel is an independent ai label remover run by its owner, with no affiliation, sponsorship or endorsement by Meta, Instagram, Google, Adobe or any camera or AI-tool maker. It strips AI label signals from image files; it is provided as is, and we do not promise a specific result on every file ever produced."
+    },
+    {
+      "id": "your-content",
+      "title": "Your images",
+      "body": "Your images stay yours. The tool reads and rewrites metadata in your browser and claims no rights over anything you process with it."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Your responsibility when posting",
+      "body": "Platforms and some jurisdictions require you to disclose AI-generated or AI-edited content. Removing a technical label from a file does not change those duties, and following them is your responsibility, not ours."
+    },
+    {
+      "id": "plans",
+      "title": "Paid plans",
+      "body": "Paid plans renew at the price and period shown on the [pricing page](/pricing/) until cancelled. Cancelling stops the next charge and keeps your cleaned files. Refunds follow the [refund policy](/refund/)."
+    },
+    {
+      "id": "changes",
+      "title": "Changes to these terms",
+      "body": "If the terms change materially, we note the change on this page with its date before it takes effect."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Service"
+  }
+}

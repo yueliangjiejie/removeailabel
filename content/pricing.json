@@ -1,0 +1,211 @@
+{
+  "title": "Pricing | Removeailabel",
+  "description": "Plans for the Removeailabel ai label remover: a free browser tool, Pro from $4.99 for your first month, Studio for high-volume image and video cleaning.",
+  "h1": "Pricing",
+  "heroText": "Removeailabel plans are for people who clean photos regularly: a free browser tool for a single image, and paid plans that add monthly volume, batch jobs and video. Pick a plan below; every price shown is what the plan costs.",
+  "ctas": [
+    {
+      "label": "Clean a photo now",
+      "href": "/#tool",
+      "primary": true
+    },
+    {
+      "label": "Compare the plans",
+      "href": "#plans",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "The free tool on the [home page](/) strips AI labels from one image in your browser, with nothing uploaded. Paid plans add batch files, video cleaning and monthly volume.",
+      "items": [
+        {
+          "title": "Free — $0",
+          "body": "The browser ai label remover, no account: strip AI signals from an image, check the before/after diff, download the clean file."
+        },
+        {
+          "title": "Pro — $4.99 for your first month, then $9/mo",
+          "body": "For new customers. 500 images per month, 50 files per job, 20 video files per month, video clips up to 5 minutes."
+        },
+        {
+          "title": "Pro yearly — $7.50/mo",
+          "body": "Same limits as Pro, save 17% against paying monthly. Billed $90 yearly."
+        },
+        {
+          "title": "Studio — $29/mo",
+          "body": "For agencies and high-volume studios. 2000 images per month, 200 files per job, 100 video files per month, video clips up to 10 minutes."
+        },
+        {
+          "title": "Studio yearly — $24.17/mo",
+          "body": "Same limits as Studio, save 17% against paying monthly. Billed $290 yearly."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "Pro or Studio",
+      "body": "The free tool stays as it is on the home page. Paid plans differ in four limits:",
+      "items": [
+        {
+          "title": "Same tool, more volume",
+          "body": "Both tiers strip the same signals from the same file types. Studio is the same tool at four times the monthly volume."
+        }
+      ],
+      "table": {
+        "caption": "Plan limits",
+        "columns": [
+          "Limit",
+          "Pro",
+          "Studio"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Images per month",
+              "500",
+              "2000"
+            ]
+          },
+          {
+            "cells": [
+              "Files per job",
+              "50",
+              "200"
+            ]
+          },
+          {
+            "cells": [
+              "Video files per month",
+              "20",
+              "100"
+            ]
+          },
+          {
+            "cells": [
+              "Longest video clip",
+              "5 minutes",
+              "10 minutes"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "trust",
+      "title": "Payments",
+      "body": "Paid plans are not open for purchase yet. When they open, checkout and card payments will be handled by Stripe, and card details never reach this site."
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Billing, cancelling and refunds, answered:"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How does the $4.99 first month work?",
+      "answer": "Your first month of Pro costs $4.99 instead of $9. The offer is for new customers. When the month ends, the plan renews at $9/mo unless you cancel before the renewal date — the terms are on [our terms page](/terms/)."
+    },
+    {
+      "question": "Can I cancel a plan?",
+      "answer": "Yes, any time, from your account. Cancelling stops the next charge; your plan keeps working to the end of the period you paid for. Files you already cleaned stay yours and remain downloadable — cancellation never locks files you made."
+    },
+    {
+      "question": "Do you offer refunds?",
+      "answer": "If a charge went through in error, or a paid plan did not do what this page promised, write within 14 days of the charge through the [contact form](/contact/) and we refund it to your card. The full policy is on the [refund page](/refund/)."
+    },
+    {
+      "question": "Do I need an account for the free tool?",
+      "answer": "No. The browser tool on the home page runs without an account, and your image never leaves your device. An account exists only for the paid plans above."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Removeailabel",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "9.00",
+            "priceCurrency": "USD",
+            "description": "$4.99 for the first month for new customers, then $9/mo. 500 images per month, 50 files per job, 20 video files per month, clips up to 5 minutes."
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro yearly",
+            "price": "90.00",
+            "priceCurrency": "USD",
+            "description": "$90 a year, the equivalent of $7.50/mo."
+          },
+          {
+            "@type": "Offer",
+            "name": "Studio",
+            "price": "29.00",
+            "priceCurrency": "USD",
+            "description": "$29/mo. 2000 images per month, 200 files per job, 100 video files per month, clips up to 10 minutes."
+          },
+          {
+            "@type": "Offer",
+            "name": "Studio yearly",
+            "price": "290.00",
+            "priceCurrency": "USD",
+            "description": "$290 a year, the equivalent of $24.17/mo."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does the $4.99 first month work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your first month of Pro costs $4.99 instead of $9. The offer is for new customers. When the month ends, the plan renews at $9/mo unless you cancel before the renewal date."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I cancel a plan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, any time. Cancelling stops the next charge; your plan keeps working to the end of the period you paid for, and files you already cleaned stay downloadable."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer refunds?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Write within 14 days of a charge through the contact form and we refund it to your card if the charge was an error or the plan did not do what the pricing page promised."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

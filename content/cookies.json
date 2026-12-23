@@ -1,0 +1,30 @@
+{
+  "title": "Cookie Policy — Removeailabel",
+  "description": "Cookie Policy for Removeailabel: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for Removeailabel. Practices change only after this page is updated.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever added, this page is updated before they are set, and blocking cookies in your browser never breaks the tool."
+    },
+    {
+      "id": "third-party-cookies",
+      "title": "Third-party cookies",
+      "body": "Stripe may set cookies during checkout to process your payment securely. We set no advertising or cross-site tracking cookies, and we do not embed social media widgets."
+    },
+    {
+      "id": "controlling-cookies",
+      "title": "Controlling cookies",
+      "body": "Your browser lets you block or delete cookies in its settings. Deleting the session cookie signs you out of a paid plan; it does not affect any file you have cleaned."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-23"
+  }
+}

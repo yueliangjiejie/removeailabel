@@ -1,0 +1,51 @@
+{
+  "title": "Contact Removeailabel",
+  "description": "Write to Removeailabel about a cleaning result that looks wrong, a label that comes back, billing or privacy. Every message goes through the form on this page.",
+  "h1": "Contact Removeailabel",
+  "heroText": "We read every message sent through the form on this page. Tell us what you were doing and what you expected, and we can act on it.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Tell us the file type and what a [metadata checker](/) still reports after cleaning. The more precise the input, the faster we can reproduce it."
+        },
+        {
+          "title": "A label that comes back",
+          "body": "If Instagram still shows AI info after you cleaned a file and posted it, tell us the platform, the app you exported with, and whether you edited the photo again before posting — re-saving can rewrite metadata."
+        },
+        {
+          "title": "A label on a real photo",
+          "body": "A false positive AI label on a photo you did not generate is worth reporting. Tell us which tool made or last edited the file, and we can tell you which signal caused it."
+        },
+        {
+          "title": "Billing and refunds",
+          "body": "Include the plan name, the charge date and the email on the account. Refund rules are on the [refund page](/refund/)."
+        },
+        {
+          "title": "Privacy or deletion",
+          "body": "Ask through the form and we confirm what we hold and delete it. What the tool itself stores is on the [privacy page](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "cannot-help",
+      "title": "What we cannot help with",
+      "body": "We cannot give legal advice about platform disclosure rules, restore a file you no longer have, or review another site's tool. We also cannot remove a label a platform adds on its servers after upload — cleaning happens in your file before you post."
+    },
+    {
+      "id": "about-this-site",
+      "title": "Who you are writing to",
+      "body": "Removeailabel is an independent site run by its owner."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact Removeailabel"
+  }
+}

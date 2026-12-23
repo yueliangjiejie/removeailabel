@@ -1,0 +1,29 @@
+{
+  "title": "Refund Policy | Removeailabel",
+  "description": "Refunds at Removeailabel: write within 14 days of a charge through the contact form. Cancelling stops the next charge; cleaned files stay yours.",
+  "h1": "Refund Policy",
+  "heroText": "If a charge was wrong or a plan did not do what the pricing page promised, we make it right. The short version is below.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "policy",
+      "title": "When you get a refund",
+      "body": "Write through the [contact form](/contact/) within 14 days of a charge, naming the plan and the charge date. We refund charges made in error, and charges for plans that failed to deliver what the pricing page promises. Refunds go back to the original card through Stripe."
+    },
+    {
+      "id": "cancellations",
+      "title": "Cancelling a plan",
+      "body": "Cancel any time from your account. Cancelling stops the next charge and your plan runs to the end of the period you paid for; we do not refund unused days inside a period you chose to leave. Images and videos you already cleaned stay downloadable — cancellation never locks your files."
+    },
+    {
+      "id": "first-month",
+      "title": "The $4.99 first month",
+      "body": "The first month of Pro is billed at $4.99 and renews at $9/mo. If you forget to cancel before the renewal and did not intend to continue, write within 14 days of that renewal charge and we refund it."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund Policy"
+  }
+}

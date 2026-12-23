@@ -1,0 +1,342 @@
+{
+  "title": "Remove AI Label from Photos - Free, No Upload | Removeailabel",
+  "description": "Remove AI label signals - C2PA, XMP and EXIF fields - from a photo in your browser. Pixels untouched, nothing uploaded. Free, no account, download the clean copy.",
+  "h1": "Remove the AI label from your photo with Removeailabel",
+  "heroText": "Removeailabel strips the AI label signals inside an image file - C2PA Content Credentials, AI-related XMP and EXIF data, and PNG text chunks - right in your browser. Nothing is uploaded, the pixels are untouched, and you download a clean copy ready to publish ([privacy](/privacy/), [cookies](/cookies/)). Free, no sign-up, no card: remove AI metadata from one image at a time, as often as you need.",
+  "ctas": [
+    {
+      "label": "Clean a photo now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See plan prices",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-gets-removed",
+      "title": "What gets removed",
+      "body": "Platforms that show an AI label read a short list of places inside the file. Removeailabel checks all of them, shows you exactly what it found, and rewrites the file with those signals gone - one pixel unchanged.",
+      "table": {
+        "caption": "AI label signals Removeailabel removes from a photo",
+        "columns": [
+          "Signal",
+          "What it is",
+          "What the cleaned copy keeps"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "C2PA Content Credentials",
+              "A signed provenance block, defined by the C2PA open standard, that records how an image was made and edited",
+              "The pixels; the credential block is stripped"
+            ],
+            "status": "working",
+            "recordKey": "signal-c2pa",
+            "evidenceRefs": [
+              "ev_061"
+            ],
+            "observedAt": "2026-12-23",
+            "sourceUrl": "https://spec.c2pa.org/specifications/specifications/2.1/index.html"
+          },
+          {
+            "cells": [
+              "XMP metadata",
+              "Adobe XMP entries that describe generation settings or AI-assisted edits",
+              "The picture; those entries are removed"
+            ],
+            "status": "working",
+            "recordKey": "signal-xmp",
+            "observedAt": "2026-12-23"
+          },
+          {
+            "cells": [
+              "EXIF data",
+              "Camera and editing records, including software strings that name AI tools",
+              "The image; the AI-related EXIF data is gone"
+            ],
+            "status": "working",
+            "recordKey": "signal-exif",
+            "observedAt": "2026-12-23"
+          },
+          {
+            "cells": [
+              "PNG text chunks",
+              "Text records stored beside the pixels in PNG files, which diffusion workflows use to note their settings",
+              "The image; the text chunks are cleared"
+            ],
+            "status": "working",
+            "recordKey": "signal-png",
+            "observedAt": "2026-12-23"
+          },
+          {
+            "cells": [
+              "Photo metadata overall",
+              "Everything the file carries about its own history - device, software, edits, place, time",
+              "A rebuilt file whose pixels match the original and whose AI signals are gone"
+            ],
+            "status": "working",
+            "recordKey": "signal-overview",
+            "observedAt": "2026-12-23"
+          }
+        ],
+        "lastCheckedAt": "2026-12-23"
+      }
+    },
+    {
+      "id": "where-ai-labels-come-from",
+      "title": "Where AI labels come from",
+      "body": "These fields are not added by the platforms at upload time. Most are written by the tool that made or last saved the image, so a photo can carry an AI label before you ever open the posting app.",
+      "items": [
+        {
+          "title": "Content Credentials",
+          "body": "Cameras, editing suites and generators that follow C2PA write a signed manifest into the file. Exports from mainstream suites with generative features are common carriers."
+        },
+        {
+          "title": "Generation settings",
+          "body": "Image generators often write their prompt and model settings into XMP metadata, so the file itself announces how it was produced."
+        },
+        {
+          "title": "Editor fingerprints",
+          "body": "EXIF software strings can name an AI-assisted editing tool even when the base photo came from a real camera."
+        },
+        {
+          "title": "Workflow notes",
+          "body": "Open-source diffusion workflows save their full settings as PNG text chunks when an image is flattened and exported. The trigger lists published by RemoveAILabel.com name Photoshop exports and Stable Diffusion workflow chunks among the metadata a platform can read (as of 23 Dec 2026)."
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Four steps, all of them on this page and all of them in your browser.",
+      "steps": [
+        {
+          "title": "Open your image",
+          "body": "Add the photo you are about to publish. It is read where it sits - on your device, in your browser."
+        },
+        {
+          "title": "See every AI signal found",
+          "body": "The scan lists each C2PA, XMP, EXIF or PNG text field the file carries, field by field, before you decide anything."
+        },
+        {
+          "title": "Compare before and after",
+          "body": "A side-by-side diff shows the file with and without the AI label signals, so you can confirm the picture is untouched."
+        },
+        {
+          "title": "Download the clean copy",
+          "body": "Save the rebuilt image and publish that file. It carries no AI label signals."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A cleaned file, start to finish",
+      "body": "Here is the whole job on one real-world case: a studio shot edited with AI-assisted tools and exported as a JPG.",
+      "steps": [
+        {
+          "title": "The file arrives with three signals",
+          "body": "The scan finds a Content Credentials manifest, XMP entries describing the generative edit, and an EXIF software string - three separate reasons a platform could label it."
+        },
+        {
+          "title": "The diff confirms nothing visual changed",
+          "body": "Before and after render identically; only the metadata layer differs. The cleaned copy keeps the export's quality."
+        },
+        {
+          "title": "The clean copy is saved straight away",
+          "body": "No queue and no wait for a server - the rebuilt file lands in your downloads folder the moment the diff is confirmed."
+        }
+      ]
+    },
+    {
+      "id": "formats",
+      "title": "Formats it works on",
+      "body": "The tool works on the image formats creators actually publish, and it knows where each format hides its metadata.",
+      "items": [
+        {
+          "title": "JPG",
+          "body": "Exported from almost every editor and camera. The cleaned copy is a valid JPG that opens anywhere the original did."
+        },
+        {
+          "title": "PNG",
+          "body": "Used for graphics, screenshots and diffusion exports. Text chunks are cleared and transparency is preserved."
+        },
+        {
+          "title": "HEIC",
+          "body": "The iPhone format. Cleaning works the same way, and the copy stays HEIC unless you convert it separately."
+        }
+      ]
+    },
+    {
+      "id": "who-this-is-for",
+      "title": "Who this tool is for",
+      "body": "The job repeats with every post, so it suits people who publish on a schedule and cannot afford a wrong label.",
+      "items": [
+        {
+          "title": "Creators posting on schedule",
+          "body": "When a post can be flagged from file metadata, cleaning before upload becomes part of publishing - once per image, every time."
+        },
+        {
+          "title": "Photographers mislabeled as AI",
+          "body": "A real photo retouched with AI-assisted tools can carry the same fields as a fully generated image. Cleaning returns the file to what it is: a photograph."
+        },
+        {
+          "title": "Online sellers",
+          "body": "Product shots assembled with generative tools do not need to carry their prompt history into a marketplace listing."
+        },
+        {
+          "title": "Studios and agencies",
+          "body": "Client work passes through several tools before delivery. Handing over a file without AI metadata keeps the record of how it was made to yourself."
+        }
+      ]
+    },
+    {
+      "id": "what-an-ai-label-is",
+      "title": "What an AI label actually is",
+      "body": "An AI label is a claim a platform reads out of your file. The claim can sit in three layers, and only one of them is a file you can edit before uploading.",
+      "items": [
+        {
+          "title": "The metadata layer",
+          "body": "C2PA manifests, XMP and EXIF entries, PNG text chunks: written into the file, travelling with it, editable before upload. This is the layer Removeailabel cleans."
+        },
+        {
+          "title": "The pixel layer",
+          "body": "Watermarks embedded in the image data itself, such as Google's SynthID. Invisible, persistent, and not metadata - changing this layer means altering the pixels."
+        },
+        {
+          "title": "The platform layer",
+          "body": "Labels applied after the platform's own analysis, or set on the account. No file preparation changes these, and this site does not claim otherwise."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What it does not do",
+      "body": "Removeailabel does one job at file level, and saying where that job ends is part of doing it well.",
+      "items": [
+        {
+          "title": "Pixel watermarks stay",
+          "body": "SynthID is embedded in the pixels themselves and is designed to survive cropping, filters and compression ([how SynthID works](https://deepmind.google/science/synthid/)). It is outside what a metadata tool can reach."
+        },
+        {
+          "title": "No detector bypass",
+          "body": "AI detectors that read the picture's content are not affected by metadata cleaning, and this site does not sell evasion of them."
+        },
+        {
+          "title": "Disclosure duties remain yours",
+          "body": "Some platforms require synthetic media to be disclosed regardless of what the file says. Check the rules where you publish, and use this tool within them ([terms](/terms/))."
+        }
+      ]
+    },
+    {
+      "id": "go-further",
+      "title": "When the job is bigger than one image",
+      "body": "The free tool cleans one image at a time. A whole batch of files, or video files, is what the paid plans are for - the [pricing page](/pricing/) lists each plan and its volumes."
+    },
+    {
+      "id": "faq",
+      "title": "Frequently asked questions",
+      "body": "The questions people ask before they clean a photo's metadata for the first time."
+    },
+    {
+      "id": "clean-your-photo",
+      "title": "Clean your photo now",
+      "body": "Open a file, check the diff, publish the clean copy."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why did a photo I took myself get an AI label?",
+      "answer": "Platforms label from the file, not from your intent. If the software that touched your photo follows C2PA or writes AI-related XMP or EXIF fields, the file itself signals AI even when the underlying photo is real - a false positive AI label from the metadata's point of view. Clean the file and that signal is gone; the photograph does not change."
+    },
+    {
+      "question": "Will the platform still add an AI label after cleaning?",
+      "answer": "Not from the file. Once the metadata signals are gone, a label that was triggered by the file's data has nothing to read. A label a platform applies from its own image analysis is separate, and cleaning the file does not change how that analysis sees the picture."
+    },
+    {
+      "question": "Can cleaning remove an AI badge on my profile or account?",
+      "answer": "No. A badge set on a profile or account lives in the platform's settings, not in any file, so no file edit can move it. Change that kind of label in the platform's own settings; use Removeailabel for the labels that come from the file you upload."
+    },
+    {
+      "question": "How many images can I clean for free?",
+      "answer": "Single-image cleaning has no daily or monthly cap. What the paid plans add is batch processing, video files and larger monthly volumes - the [plan comparison](/pricing/) has the numbers."
+    },
+    {
+      "question": "What happens to my original file?",
+      "answer": "Nothing. Removeailabel writes a new, cleaned copy and offers it as a download; your original stays on your device exactly as it was. Because the clean copy is a separate file you can always go back, and there is no way to restore the removed signals into it later - keep the original if you may need them."
+    },
+    {
+      "question": "Is the cleaned copy safe to open and edit afterwards?",
+      "answer": "Yes - it is an ordinary image file. Editors, converters and platforms read it exactly like any other file of its format. If you edit the cleaned copy again in a tool that writes AI metadata, those new signals are written by that save, so clean last, right before you publish."
+    },
+    {
+      "question": "The result looks wrong - what should I do?",
+      "answer": "Use the [contact form](/contact/). Say what you opened, what the scan reported, and what you expected instead - for example a field you believe was missed or a file that failed to open. That is enough to reproduce the problem and answer you."
+    },
+    {
+      "question": "How do I cancel a paid plan or get a refund?",
+      "answer": "Paid plans are billed through a hosted checkout. When a refund applies and how to ask for one is set out on the [refund page](/refund/), and the plan details sit on [pricing](/pricing/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Removeailabel",
+        "applicationCategory": "UtilityApplication",
+        "operatingSystem": "Any modern web browser",
+        "description": "A free browser tool that removes C2PA, XMP and EXIF AI label signals from a photo without uploading it, shows a before/after diff, and offers the cleaned file for download.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Removeailabel"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why did a photo I took myself get an AI label?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Platforms label from the file, not from your intent. If the software that touched your photo follows C2PA or writes AI-related XMP or EXIF fields, the file itself signals AI even when the underlying photo is real. Clean the file and that signal is gone; the photograph does not change."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will the platform still add an AI label after cleaning?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not from the file. Once the metadata signals are gone, a label that was triggered by the file's data has nothing to read. A label a platform applies from its own image analysis is separate, and cleaning the file does not change how that analysis sees the picture."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many images can I clean for free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Single-image cleaning has no daily or monthly cap. What the paid plans add is batch processing, video files and larger monthly volumes on the pricing page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to my original file?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nothing. Removeailabel writes a new, cleaned copy and offers it as a download; your original stays on your device exactly as it was."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
