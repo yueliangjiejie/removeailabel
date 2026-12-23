@@ -479,7 +479,6 @@ export default function LabelRemover({ strings: t }: { strings: Strings }) {
               </div>
             </div>
           </div>
-        </div>
         <div role="group" ref={outputRef} className="ss-tool-part ral-output" data-tool-output="" aria-label={t.outputRegion}>
           <div className="ss-action ral-action">
             <button
