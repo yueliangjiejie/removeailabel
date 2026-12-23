@@ -282,6 +282,7 @@ export default function LabelRemover({ strings: t }: { strings: Strings }) {
   const [progress, setProgress] = useState(0);
   const [error, setError] = useState<string | null>(null);
   const [hint, setHint] = useState<string | null>(null);
+  const [askedToChoose, setAskedToChoose] = useState(false);
   const [dragOver, setDragOver] = useState(false);
 
   const inputRef = useRef<HTMLInputElement>(null);
@@ -296,7 +297,8 @@ export default function LabelRemover({ strings: t }: { strings: Strings }) {
   useEffect(() => () => { urlsRef.current.forEach((u) => URL.revokeObjectURL(u)); }, []);
 
   const state = stage === "scanning" || stage === "cleaning" ? "working"
-    : stage === "cleaned" ? "success" : stage === "error" ? "error" : "idle";
+    : stage === "cleaned" ? "success" : stage === "error" ? "error"
+    : stage === "empty" && askedToChoose ? "success" : "idle";
   const primaryLabel = stage === "scanning" ? t.primaryScan
     : stage === "cleaning" ? t.primaryClean
     : stage === "error" ? t.primaryRetry
@@ -400,6 +402,7 @@ export default function LabelRemover({ strings: t }: { strings: Strings }) {
       return;
     }
     if (stage === "empty" || !fileMeta) {
+      setAskedToChoose(true);
       setHint(t.needFile);
       inputRef.current?.focus();
       return;
