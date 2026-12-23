@@ -57,12 +57,12 @@
   --text-quiet: #a9b8c2;
   --text-muted: #a9b8c2;
   --accent: #3fbf9f;
-  --accent-ink: #06231b;
+  --accent-ink: color-mix(in srgb, var(--accent) 70%, var(--text));
   --on-accent: #06231b;
   --accent-soft: rgba(63, 191, 159, 0.12);
   --accent-line: rgba(63, 191, 159, 0.5);
   --secondary: #8fb3cd;
-  --secondary-ink: #0b1822;
+  --secondary-ink: color-mix(in srgb, var(--text) 62%, var(--background));
   --secondary-soft: rgba(143, 179, 205, 0.12);
   --secondary-line: rgba(143, 179, 205, 0.42);
   --ok: #3fbf9f;
@@ -430,8 +430,7 @@ a {
   width: 100%;
   font-size: 16px;
 }
-.ral-primary.is-not-ready,
-.ral-primary[aria-disabled="true"] {
+.ral-primary.is-not-ready {
   opacity: 0.55;
   cursor: not-allowed;
 }
@@ -479,7 +478,7 @@ a {
 }
 .ral-output-intro {
   margin: 0;
-  text-align: center;
+  text-align: left;
   width: 100%;
 }
 .ral-busy {

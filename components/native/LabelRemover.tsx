@@ -11,8 +11,9 @@
  * DOM contract (QA drives through it):
  *   root   [data-capability="ai-label-remover"][data-operation][data-state]
  *   inputs [data-tool-input="image" | "format"]   (format opens on "png")
- *   output [data-tool-output] — one line before the first run, the ledger,
- *          the pixel-diff confirmation and the download once cleaned.
+ *   output [data-tool-output] — the primary action (a press answers here),
+ *          the idle line, the ledger, the pixel-diff confirmation and the
+ *          download once cleaned.
  */
 import { useEffect, useRef, useState } from "react";
 import type { CSSProperties, DragEvent, FormEvent } from "react";
@@ -285,6 +286,8 @@ export default function LabelRemover({ strings: t }: { strings: Strings }) {
 
   const inputRef = useRef<HTMLInputElement>(null);
   const outputRef = useRef<HTMLDivElement>(null);
+  const resultRef = useRef<HTMLDivElement>(null);
+  const pendingRunRef = useRef(false);
   const runIdRef = useRef(0);
   const urlsRef = useRef<string[]>([]);
   const formatRef = useRef<Fmt>(format);
@@ -302,6 +305,7 @@ export default function LabelRemover({ strings: t }: { strings: Strings }) {
 
   const onPick = async (file: File): Promise<void> => {
     const run = ++runIdRef.current;
+    pendingRunRef.current = false;
     setFileMeta({ name: file.name, size: file.size });
     setRows([]); setRevealed(0); setResult(null); setError(null); setHint(null);
     setStage("scanning"); setProgress(4);
@@ -334,6 +338,10 @@ export default function LabelRemover({ strings: t }: { strings: Strings }) {
       if (found.length === 0) { await sleep(300); if (runIdRef.current !== run) return; }
       setProgress(100);
       setStage("ready");
+      if (pendingRunRef.current) {
+        pendingRunRef.current = false;
+        void runClean(formatRef.current);
+      }
     } catch (err) {
       if (runIdRef.current !== run) return;
       setStage("error");
@@ -372,7 +380,7 @@ export default function LabelRemover({ strings: t }: { strings: Strings }) {
       setResult({ url, name: downloadName(input.name, format2), size: blob.size, width, height, diff, total: width * height * 4, format: format2 });
       setStage("cleaned");
       requestAnimationFrame(() => {
-        outputRef.current?.scrollIntoView({ behavior: prefersReduced() ? "auto" : "smooth", block: "nearest" });
+        resultRef.current?.scrollIntoView({ behavior: prefersReduced() ? "auto" : "smooth", block: "nearest" });
       });
     } catch (err) {
       if (runIdRef.current !== run) return;
@@ -385,7 +393,12 @@ export default function LabelRemover({ strings: t }: { strings: Strings }) {
 
   const onSubmit = (e: FormEvent<HTMLFormElement>): void => {
     e.preventDefault();
-    if (stage === "scanning" || stage === "cleaning") return;
+    if (stage === "cleaning") return;
+    if (stage === "scanning") {
+      // A press during the scan queues the clean for when the ledger is done.
+      pendingRunRef.current = true;
+      return;
+    }
     if (stage === "empty" || !fileMeta) {
       setHint(t.needFile);
       inputRef.current?.focus();
@@ -425,9 +438,9 @@ export default function LabelRemover({ strings: t }: { strings: Strings }) {
       aria-labelledby="tool-title"
     >
       <h2 id="tool-title" className="ral-sr-only">{t.benchTitle}</h2>
-      <div className="ss-tool-body" data-split="">
-        <div className="ss-tool-part">
-          <form className="ss-stack ral-form" onSubmit={onSubmit} noValidate>
+      <form className="ral-form" onSubmit={onSubmit} noValidate>
+        <div className="ss-tool-body" data-split="">
+          <div className="ss-tool-part ss-stack ral-form-side">
             <div className={`ss-drop ral-drop${dragOver ? " is-over" : ""}`} data-over={dragOver || undefined} {...dragProps}>
               <input
                 ref={inputRef}
@@ -465,28 +478,27 @@ export default function LabelRemover({ strings: t }: { strings: Strings }) {
                 </select>
               </div>
             </div>
-            <div className="ss-action ral-action">
-              <button
-                type="submit"
-                data-jtbd-action="clean"
-                className={`ss-primary ral-primary${stage === "empty" ? " is-not-ready" : ""}`}
-                aria-disabled={stage === "empty" ? "true" : undefined}
-                aria-busy={state === "working" ? "true" : undefined}
-              >
-                {primaryLabel}
-              </button>
-              {state === "working" ? (
-                <div className="ral-progress" role="progressbar" aria-label={stage === "cleaning" ? t.cleanTitle : t.scanTitle} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(progress)}>
-                  <span className="ral-progress-fill" style={{ width: `${Math.max(3, Math.min(100, progress))}%` }} />
-                </div>
-              ) : null}
-              <p className="ss-quiet ral-privacy">{t.privacyLine}</p>
-              <p className="ral-live" role="status" aria-live="polite">{hint ?? ""}</p>
-              {errorText ? <p className="ral-error" role="alert">{errorText}</p> : null}
-            </div>
-          </form>
+          </div>
         </div>
         <div role="group" ref={outputRef} className="ss-tool-part ral-output" data-tool-output="" aria-label={t.outputRegion}>
+          <div className="ss-action ral-action">
+            <button
+              type="submit"
+              data-jtbd-action="clean"
+              className={`ss-primary ral-primary${stage === "empty" ? " is-not-ready" : ""}`}
+              aria-busy={state === "working" ? "true" : undefined}
+            >
+              {primaryLabel}
+            </button>
+            {state === "working" ? (
+              <div className="ral-progress" role="progressbar" aria-label={stage === "cleaning" ? t.cleanTitle : t.scanTitle} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(progress)}>
+                <span className="ral-progress-fill" style={{ width: `${Math.max(3, Math.min(100, progress))}%` }} />
+              </div>
+            ) : null}
+            <p className="ss-quiet ral-privacy">{t.privacyLine}</p>
+            <p className="ral-live" role="status" aria-live="polite">{hint ?? ""}</p>
+            {errorText ? <p className="ral-error" role="alert">{errorText}</p> : null}
+          </div>
           {stage === "empty" ? <p className="ss-quiet ral-output-intro">{t.outputIntro}</p> : null}
           {state === "working" ? (
             <p className="ss-quiet ral-busy">{stage === "cleaning" ? t.cleanTitle : t.scanTitle}</p>
@@ -505,9 +517,14 @@ export default function LabelRemover({ strings: t }: { strings: Strings }) {
               )}
             </div>
           ) : null}
-          {result ? <CleanResultView result={result} originalUrl={originalUrl} t={t} /> : null}
+          {result ? (
+            <div ref={resultRef}>
+              <CleanResultView result={result} originalUrl={originalUrl} t={t} />
+            </div>
+          ) : null}
         </div>
-      </div>
+        </div>
+      </form>
     </section>
   );
 }

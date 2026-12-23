@@ -34,7 +34,7 @@ const en: UiStrings = {
   privacyLine: "Runs in your browser. Nothing uploaded. Free, no sign-up.",
 
   // Tool: output region
-  outputRegion: "Cleaned image — the scan list, the pixel-untouched confirmation and the cleaned file",
+  outputRegion: "Bench output — the Remove AI label action, the scan list, the pixel-untouched confirmation and the cleaned file",
   outputIntro: "Choose a photo to see the metadata fields it carries and get a clean copy.",
   scanTitle: "Reading the file's metadata fields…",
   cleanTitle: "Rebuilding the image without the found fields…",
