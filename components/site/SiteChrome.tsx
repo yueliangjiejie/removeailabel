@@ -124,6 +124,11 @@ export function SiteFooter({ config }: SiteFooterProps) {
         ))}
       </div>
       <div className="ss-container footer-note">
+        {config.contactEmail ? (
+          <p className="footer-email">
+            <a href={`mailto:${config.contactEmail}`}>{config.contactEmail}</a>
+          </p>
+        ) : null}
         {config.footerNote ? <p>{config.footerNote}</p> : null}
         <p className="footer-copyright">{t.copyright.replace("{year}", String(year))}</p>
       </div>

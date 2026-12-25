@@ -25,6 +25,12 @@ export default function ContactPage({ content }: { content: PageContent }) {
             <div className="contact-form-card">
               <h2>{t.contactFormTitle}</h2>
               <ContactForm strings={t} />
+              {siteConfig.contactEmail ? (
+                <p className="contact-form-email">
+                  Prefer email? Write to{" "}
+                  <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a>.
+                </p>
+              ) : null}
             </div>
             {itemsSection && itemsSection.items ? (
               <aside className="contact-aside" aria-labelledby={itemsSection.id}>

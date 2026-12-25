@@ -1046,7 +1046,8 @@
       ]
     }
   ],
-  "footerNote": "Removeailabel is an independent site run by its owner, with no affiliation to Meta, Instagram, Google, Adobe or any AI-tool maker. Cleaning removes metadata signals only — pixel watermarks and platform disclosure duties are outside its reach.",
+  "contactEmail": "hello@remove-ailabels.com",
+   "footerNote": "Removeailabel is an independent site run by its owner, with no affiliation to Meta, Instagram, Google, Adobe or any AI-tool maker. Cleaning removes metadata signals only — pixel watermarks and platform disclosure duties are outside its reach.",
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
