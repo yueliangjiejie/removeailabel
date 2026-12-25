@@ -104,7 +104,7 @@ const en: UiStrings = {
   contactMessagePlaceholder: "What do you need, and on which page?",
   contactSend: "Send message",
   contactSending: "Sending…",
-  contactOk: "Stored. We read every message and reply within two working days.",
+  contactOk: "Your message has been stored for review.",
   contactErr: "The message could not be stored. Try again in a moment.",
   contactInvalid: "Add your email and a short message first.",
   contactEmailInvalid: "Add a valid email so we can reply.",

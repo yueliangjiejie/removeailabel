@@ -61,6 +61,7 @@ migrations_dir = "migrations"
 [env.production]
 name = "removeailabel"
 workers_dev = true
+routes = [{ pattern = "remove-ailabels.com", custom_domain = true }]
 
 [env.production.assets]
 directory = "dist"
